@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Micaela García García</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+</head>
+
+<body>
+
+    <div class="tabla-contenido">
+        <table>
+            <thead>
+                <tr>
+                    <th>EVENTO</th>
+                    <th>CATEGORÍAS</th>
+                    <th>DESCRIPCIÓN</th>
+                    <th>USO COMÚN</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!--RATÓN-->
+                <tr>
+                    <td><code>click</code></td>
+                    <td><span class="badge badge-mouse">Ratón</span></td>
+                    <td>Se dispara cuando el usuario presiona y suelta el botón principal del ratón (o toca la pantalla
+                        en dispositivos táctiles) sobre un mismo elemento.</td>
+                    <td>Activar botones, enlaces, abrir menús o enviar acciones.</td>
+                </tr>
+                <tr>
+                    <td><code>dbclick</code></td>
+                    <td><span class="badge badge-mouse">Ratón</span></td>
+                    <td>Ocurre cuando se realizan dos clics rápidos y consecutivos sobre el mismo elemento.</td>
+                    <td>Ampliar imágenes, editar texto en línea o abrir elementos en interfaces tipo escritorio.</td>
+                </tr>
+                <tr>
+                    <td><code>mouseenter</code></td>
+                    <td><span class="badge badge-mouse">Ratón</span></td>
+                    <td>Se activa en el instante en que el puntero del ratón entra en el área que ocupa un elemento. A
+                        diferencia de mouseover, no se dispara repetidamente si el ratón pasa por encima de los
+                        elementos hijos internos.</td>
+                    <td>Mostrar información adicional (tooltips), desplegar submenús o iniciar animaciones.</td>
+                </tr>
+                <tr>
+                    <td><code>mouseleave</code></td>
+                    <td><span class="badge badge-mouse">Ratón</span></td>
+                    <td>Es el opuesto a mouseenter; se dispara cuando el puntero sale completamente del área de un
+                        elemento y de todos sus hijos.</td>
+                    <td>Ocultar menús desplegables o restaurar el estado visual original de una tarjeta.</td>
+                </tr>
+                <tr>
+                    <td><code>contextmenu</code></td>
+                    <td><span class="badge badge-mouse">Ratón</span></td>
+                    <td>Se produce cuando el usuario intenta abrir el menú contextual, generalmente haciendo clic con el
+                        botón derecho del ratón.</td>
+                    <td>Bloquear el menú por defecto del navegador (usando event.preventDefault()) para mostrar un menú
+                        personalizado de la aplicación.</td>
+                </tr>
+                <!--TECLADO-->
+                <tr>
+                    <td><code>keydown</code></td>
+                    <td><span class="badge badge-keyboard">Teclado</span></td>
+                    <td>Se dispara en el momento exacto en que se presiona cualquier tecla, sin importar si produce un
+                        carácter visible o no (como <code>Shift, Ctrl, Esc</code> o las flechas). Si se mantiene
+                        pulsada, el evento
+                        se repite.</td>
+                    <td>Controles de movimiento en videojuegos, atajos de teclado (<code>Ctrl + S</code>) o cerrar
+                        modales con la
+                        tecla Escape.</td>
+                </tr>
+                <tr>
+                    <td><code>keyup</code></td>
+                    <td><span class="badge badge-keyboard">Teclado</span></td>
+                    <td>Ocurre cuando el usuario suelta una tecla que había presionado previamente.</td>
+                    <td>Ejecutar búsquedas en tiempo real o validaciones justo después de que el usuario termina de
+                        pulsar una tecla.</td>
+                </tr>
+                <!--FORMULARIO-->
+                <tr>
+                    <td><code>submit</code></td>
+                    <td><span class="badge badge-form">Formulario</span></td>
+                    <td>Se dispara exclusivamente sobre la etiqueta <code>&lt;form&gt;</code> cuando el usuario intenta
+                        enviarlo (ya sea
+                        pulsando un botón de tipo <code>submit</code> o presionando <code>Enter</code> dentro de un
+                        campo).</td>
+                    <td>Validar todos los datos antes de enviarlos al servidor o detener la recarga de página para
+                        enviar los datos mediante <code>fetch</code> / AJAX.</td>
+                </tr>
+                <tr>
+                    <td><code>input</code></td>
+                    <td><span class="badge badge-form">Formulario</span></td>
+                    <td>Se activa de forma inmediata cada vez que el valor de un <code>&lt;input&gt;</code>,
+                        <code>&lt;textarea&gt;</code> o <code>&lt;select&gt;</code> cambia, ya sea escribiendo, borrando
+                        o pegando texto.
+                    </td>
+                    <td>Contadores de caracteres en vivo, filtros de búsqueda instantáneos o medidores de seguridad de
+                        contraseñas.</td>
+                </tr>
+                <tr>
+                    <td><code>change</code></td>
+                    <td><span class="badge badge-form">Formulario</span></td>
+                    <td>Ocurre cuando un elemento (como un campo de texto o un botón) recibe el foco de atención, ya sea
+                        al hacer clic en él o al navegar con la tecla <code>Tab</code>.</td>
+                    <td>Resaltar el campo activo o mostrar instrucciones de ayuda sobre qué formato de datos se espera.
+                    </td>
+                </tr>
+                <tr>
+                    <td><code>blur</code></td>
+                    <td><span class="badge badge-form">Formulario</span></td>
+                    <td>Es el inverso de <code>focus</code>; se dispara cuando el elemento pierde el foco porque el
+                        usuario hace clic fuera o avanza al siguiente elemento.</td>
+                    <td>Validar un campo individual (por ejemplo, comprobar si un correo electrónico tiene @) justo
+                        cuando el usuario termina de rellenarlo y pasa al siguiente.</td>
+                </tr>
+                <!--DOCUMENTO Y VENTANA-->
+                <tr>
+                    <td><code>DOMContentLoaded</code></td>
+                    <td><span class="badge badge-dom">DOM / Ventana</span></td>
+                    <td>Se dispara sobre el objeto <code>document</code> cuando el navegador ha terminado de leer y
+                        construir todo el
+                        árbol HTML, sin esperar a que terminen de descargarse las imágenes, hojas de estilo externas o
+                        vídeos.</td>
+                    <td>Es el lugar estándar y seguro para inicializar scripts que necesitan manipular elementos del DOM
+                        sin riesgo de que aún no existan.</td>
+                </tr>
+                <tr>
+                    <td><code>scroll</code></td>
+                    <td><span class="badge badge-dom">DOM / Ventana</span></td>
+                    <td>Se activa continuamente mientras el usuario desplaza la barra de desplazamiento de la página o
+                        de un contenedor interno con desbordamiento (<code>overflow</code>).
+                    </td>
+                    <td>Crear barras de navegación fijas que cambian de color al bajar, cargar más contenido
+                        automáticamente (scroll infinito) o mostrar un botón de "Volver arriba".</td>
+                </tr>
+                <tr>
+                    <td><code>resize</code></td>
+                    <td><span class="badge badge-dom">DOM / Ventana</span></td>
+                    <td>Se dispara sobre el objeto <code>window</code> cada vez que cambian las dimensiones de la
+                        ventana del
+                        navegador (por ejemplo, al maximizar, arrastrar los bordes o rotar un teléfono móvil).</td>
+                    <td>Recalcular el tamaño de gráficos dinámicos en un <canvas> o adaptar comportamientos de interfaz
+                            que dependen del ancho exacto de la pantalla.</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+
+
+
+</body>
+
+</html>

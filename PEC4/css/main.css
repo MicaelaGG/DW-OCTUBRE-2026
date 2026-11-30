@@ -495,6 +495,12 @@ header img {
     color: #aaaaaa;
 }
 
+
+
+
+/* PÁGINA - ROPA FEMENINA */
+
+/* HERO */
 .hero-mujer {
     position: relative;
     width: 100%;
@@ -507,11 +513,6 @@ header img {
     background-color: rgba(0, 0, 0, 0.2);
 }
 
-
-
-/* PÁGINA - ROPA FEMENINA */
-
-/* HERO */
 .hero-mujer h1 {
     position: absolute;
     top: 50%;
