@@ -380,6 +380,238 @@ header img {
 
 
 
+/* PÁGINA - ROPA FEMENINA */
+
+/* HERO */
+.hero-mujer {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-femenina.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-mujer h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+
+/* NUEVA COLECCIÓN */
+.main-femenina {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 32px 48px;
+}
+
+.titulo-coleccion-femenina {
+    margin: 0 0 18px;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #333333;
+}
+
+.coleccion-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.coleccion-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.coleccion-carta {
+    display: block;
+    aspect-ratio: 1 / 1;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    overflow: visible;
+}
+
+.coleccion-carta img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coleccion-flecha {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #333333;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+
+/* SECCIÓN BANNER ROPA -- NECESITA JS */
+.perchero {
+    background-image: url('../assets/imagenes/prueba-fondo.jpg');
+}
+.camisetas-banner {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    overflow: visible;
+}
+
+.camisetas-banner img {
+    display: block;
+    width: 100vw;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    margin-left: -200px;
+}
+
+
+
+/* SECCIÓN DE PRODUCTO ELEGIDO */
+.pantalon-destacado {
+    display: grid;
+    grid-template-columns: 0.7fr 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.pantalon-destacado img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.pantalon-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-top: 8px;
+}
+
+.pantalon-nombre {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #333333;
+}
+
+.pantalon-descripcion {
+    margin: 0 0 24px;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.pantalon-etiqueta {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.tallas-lista {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px
+}
+
+.talla-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.talla-btn:hover, .tall-btn:focus-visible {
+    border-color: #111111;
+    background-color: #eceae4;
+}
+
+.pantalon-precio {
+    margin: 0 0 20px;
+    font-size: 1rem;
+    color: #333333;
+}
+
+.btn-carrito {
+    width: 100%;
+    padding: 12x 16px;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-carrito:hover {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}
+
+
+
+
+/* PÁGINA - ROPA FEMENINA */
+
+/* HERO */
+.hero-hombre {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-masculina-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-hombre h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+
 
 
 
@@ -493,201 +725,4 @@ header img {
     gap: 16px;
     font-size: 0.85rem;
     color: #aaaaaa;
-}
-
-.hero-mujer {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    background-image: url('../assets/imagenes/moda-femenina.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-blend-mode: color;
-    background-color: rgba(0, 0, 0, 0.2);
-}
-
-
-
-/* PÁGINA - ROPA FEMENINA */
-
-/* HERO */
-.hero-mujer h1 {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 100%;
-    text-align: center;
-    z-index: 1;
-    text-decoration: none;
-    letter-spacing: 1.5px;
-    font-size: 50px;
-    color: #ffffff;
-}
-
-
-/* NUEVA COLECCIÓN */
-.main-femenina {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 24px 32px 48px;
-}
-
-.titulo-coleccion-femenina {
-    margin: 0 0 18px;
-    font-size: 1rem;
-    font-weight: 400;
-    letter-spacing: 1px;
-    color: #333333;
-}
-
-.coleccion-wrapper {
-    position: relative;
-    display: flex;
-    align-items: center;
-}
-
-.coleccion-grid {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.coleccion-carta {
-    display: block;
-    aspect-ratio: 1 / 1;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    overflow: hidden;
-}
-
-.coleccion-carta img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.coleccion-flecha {
-    position: absolute;
-    right: -30px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: transparent;
-    border: none;
-    font-size: 1.8rem;
-    line-height: 1;
-    color: #333333;
-    cursor: pointer;
-    padding: 4px 8px;
-}
-
-
-/* SECCIÓN BANNER ROPA -- NECESITA JS */
-.camisetas-banner {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 6;
-    overflow: hidden;
-}
-
-.camisetas-banner img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-}
-
-
-
-/* SECCIÓN DE PRODUCTO ELEGIDO */
-.pantalon-destacado {
-    display: grid;
-    grid-template-columns: 0.7fr 1fr;
-    gap: 36px;
-    align-items: start;
-}
-
-.pantalon-destacado img {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    display: block;
-    object-fit: cover;
-    object-position: center top;
-}
-
-.pantalon-info {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding-top: 8px;
-}
-
-.pantalon-nombre {
-    margin: 0 0 12px;
-    font-size: 1.05rem;
-    font-weight: 400;
-    color: #333333;
-}
-
-.pantalon-descripcion {
-    margin: 0 0 24px;
-    font-size: 0.95rem;
-    color: #444444;
-}
-
-.pantalon-etiqueta {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 0.95rem;
-    color: #444444;
-}
-
-.tallas-lista {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 24px
-}
-
-.talla-btn {
-    width: 38px;
-    height: 38px;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    color: #333333;
-    font-size: 0.8rem;
-    cursor: pointer;
-}
-
-.talla-btn:hover, .tall-btn:focus-visible {
-    border-color: #111111;
-    background-color: #eceae4;
-}
-
-.pantalon-precio {
-    margin: 0 0 20px;
-    font-size: 1rem;
-    color: #333333;
-}
-
-.btn-carrito {
-    width: 100%;
-    padding: 12x 16px;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    color: #333333;
-    font-size: 0.95rem;
-    cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.btn-carrito:hover {
-    background-color: #222222;
-    color: #ffffff;
-    border-color: #222222;
 }
