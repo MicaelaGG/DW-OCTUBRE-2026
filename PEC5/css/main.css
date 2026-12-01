@@ -1,0 +1,905 @@
+@font-face {
+    font-family: 'oswald';
+    src: url('../fonts/Oswald-Variable.woff2') format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /* COLORES GLOBALES (Color Hunt)*/
+    --color-principal: #000000;
+    --color-secundario: #CFFFE2;
+    --color-accento: #A2D5C6;
+    --color-fondo: #F6F6F6;
+    --color-texto: #333333;
+    --color-enlace: #1effc3;
+    --color-tercierio: #838383;
+
+    /* TIPOGRAFÍAS Y TAMAÑOS DE FUENTE */
+    --fuente-principal: 'Arial', sans-serif;
+    --tamaño-texto-base: 1rem;
+    --tamaño-título: 1.5rem;
+    --tamaño-subtítulo: 1.25rem;
+
+}
+
+body {
+    overflow-x: hidden;
+    font-family: oswald;
+}
+
+header {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    flex-direction: row;
+    color: #010125;
+    width: 100%;
+}
+
+header img {
+    width: 30%;
+}
+
+.menu-hamburguesa {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+/* BOTÓN 3 RAYITAS */
+.hamburguesa {
+    display: flex;
+    flex-direction: column;
+    gap: .375rem;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburguesa span {
+    width: 1.75rem;
+    height: .1875rem;
+    background-color: #F6F6F6;
+    border-radius: .1875rem;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* BARRA LETERAL */
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 17.5rem;
+    max-width: 80vw;
+    height: 100vh;
+    background-color: #F6F6F6;
+    padding: 4.375rem 1.25rem;
+    box-shadow: -0.25rem 0 .9375rem rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.lista a {
+    color: #3d4642;
+    text-decoration: none;
+    font-size: 1.125rem;
+    display: block;
+    padding: .625rem;
+    border-bottom: .0625rem solid #3d4642;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.lista a:hover {
+    color: #A2D5C6;
+    padding-left: 1.25rem;
+}
+
+/* FONDO OSCURO AL ABRIR MENÚ */
+.superposicion {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 999;
+}
+
+/* PARA QUE SALGA EL MENÚ LATERAL */
+.menu-hamburguesa:checked~.menu-lateral {
+    transform: translateX(0);
+}
+
+.menu-hamburguesa:checked~.superposicion {
+    opacity: 1;
+    visibility: visible;
+}
+
+.menu-hamburguesa:checked~.hamburguesa {
+    position: fixed;
+    top: 1.25rem;
+    right: 1.25rem;
+    z-index: 1001;
+}
+
+.menu-hamburguesa:checked~.hamburguesa span:nth-child(1) {
+    transform: rotate(45deg) translate(.375rem, .375rem);
+    background-color: #000000;
+}
+
+.menu-hamburguesa:checked~.hamburguesa span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-hamburguesa:checked~.hamburguesa span:nth-child(3) {
+    transform: rotate(-45deg) translate(.375rem, -0.4688rem);
+    background-color: #000000;
+}
+
+
+/* SECCIÓN HERO */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/seccion-hero-inicio.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.btn-hero h1 {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-decoration: none;
+    letter-spacing: .0938rem;
+    font-size: 2.1875rem;
+    color: #ffffff;
+}
+
+.mujer h1 {
+    right: 3.125rem;
+}
+
+.hombre h1 {
+    left: 3.125rem;
+}
+
+
+/* SECCIÓN CATEGORÍAS INICIO*/
+.categorias {
+    max-width: 100vw;
+    margin: 0 auto;
+    padding: 1.25rem;
+    background-image: url('../assets/imagenes/fondo-descuento-2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.379);
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin: 3.125rem;
+}
+
+.bloque-grid {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.bloque-grid.camisetas {
+    grid-column: 1 / 2;
+    grid-row: 1;
+}
+
+.bloque-grid.abrigos {
+    grid-column: 2 / 3;
+    grid-row: 1;
+}
+
+.bloque-grid.accesorios {
+    grid-column: 3 / 4;
+    grid-row: 1;
+}
+
+.bloque-grid.zapatos {
+    grid-column: 1 / 4;
+    grid-row: 2;
+}
+
+.bloque-grid img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.categoria-texto {
+    position: absolute;
+    text-align: center;
+    left: 50%;
+    bottom: 1.25rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: .0625rem .0625rem .125rem rgba(0, 0, 0, 0.7);
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+
+/* SECCIÓN OFERTAS INICIO */
+.ofertas {
+    max-width: 100vw;
+    margin: 0 auto;
+    padding: 3.75rem 1.875rem;
+    background-image: url('../assets/imagenes/fondo-descuento.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(255, 255, 255, 0.729);
+}
+
+/*titulo*/
+.ofertas-titulo {
+    margin: 0 0 1.25rem;
+    padding: .625rem 1rem;
+    color: #c83232;
+    font-size: 1.5rem;
+}
+
+/*empieza grid*/
+.ofertas-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+}
+
+.producto {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+.producto-imagen {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    margin-bottom: .625rem;
+}
+
+.producto-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*porcentaje de descuento*/
+.descuento {
+    position: absolute;
+    top: .625rem;
+    left: .625rem;
+    z-index: 2;
+    padding: .3125rem .625rem;
+    background-color: #c83232df;
+    color: #ffffff;
+    font-size: .875rem;
+    font-weight: bold;
+    border-radius: .375rem;
+}
+
+/*nombre producto y precio*/
+.producto-titulo {
+    margin: 0 0 .375rem;
+}
+
+.producto-precio {
+    display: flex;
+    align-items: baseline;
+    gap: .625rem;
+    margin-bottom: .875rem;
+    color: #c83232;
+}
+
+/*botón compra*/
+.btn-comprar {
+    margin-top: auto;
+    display: block;
+    width: 100%;
+    padding: .125rem .625rem;
+    text-align: center;
+    text-decoration: none;
+    color: #c83232;
+    border: .125rem solid #c83232;
+    border-radius: 1.25rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-comprar:hover {
+    background-color: #c83232;
+    color: #ffffff;
+}
+
+/*boton todas las ofertas*/
+.btn-todas-ofertas {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: .125rem .125rem;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.25rem;
+    color: #ffffff;
+    background-color: #302d2d77;
+    border: .1875rem solid #00000039;
+    border-radius: 1.25rem;
+    transition: background-color 0.2s ease;
+    grid-column: 1 / 5;
+}
+
+.btn-todas-oferta:hover {
+    background-color: #ecb3b3;
+}
+
+
+
+
+
+/* PÁGINA - ROPA FEMENINA */
+/* HERO */
+.hero-mujer {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-femenina.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-mujer h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: .0938rem;
+    font-size: 3.125rem;
+    color: #ffffff;
+}
+
+/* NUEVA COLECCIÓN */
+.main-femenina {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 3rem;
+}
+
+.titulo-coleccion-femenina {
+    margin: 0 0 1.125rem;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: .0625rem;
+    color: #333333;
+}
+
+.coleccion-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.coleccion-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.coleccion-carta {
+    display: block;
+    aspect-ratio: 1 / 1;
+    border: .0625rem solid #777777;
+    background-color: #f8f7f4;
+    overflow: hidden;
+}
+
+.coleccion-carta img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coleccion-flecha {
+    position: absolute;
+    right: -1.875rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: #333333;
+    cursor: pointer;
+    padding: .25rem .5rem;
+}
+
+/* SECCIÓN BANNER ROPA -- NECESITA JS */
+.camisetas-banner {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    overflow: hidden;
+}
+
+.camisetas-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+
+/* SECCIÓN DE PRODUCTO ELEGIDO */
+.pantalon-destacado {
+    display: grid;
+    grid-template-columns: 0.7fr 1fr;
+    gap: 2.25rem;
+    align-items: start;
+}
+
+.pantalon-destacado img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.pantalon-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-top: .5rem;
+}
+
+.pantalon-nombre {
+    margin: 0 0 .75rem;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #333333;
+}
+
+.pantalon-descripcion {
+    margin: 0 0 1.5rem;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.pantalon-etiqueta {
+    display: block;
+    margin-bottom: .625rem;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.tallas-lista {
+    display: flex;
+    gap: .5rem;
+    margin-bottom: 1.5rem
+}
+
+.talla-btn {
+    width: 2.375rem;
+    height: 2.375rem;
+    border: .0625rem solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.talla-btn:hover,
+.tall-btn:focus-visible {
+    border-color: #111111;
+    background-color: #eceae4;
+}
+
+.pantalon-precio {
+    margin: 0 0 1.25rem;
+    font-size: 1rem;
+    color: #333333;
+}
+
+.btn-carrito {
+    width: 100%;
+    padding: 12x 1rem;
+    border: .0625rem solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-carrito:hover {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}
+
+
+
+
+/* ROPA HOMBRE */
+.hero-hombre {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-masculina-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-hombre h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: .0938rem;
+    font-size: 3.125rem;
+    color: #ffffff;
+}
+
+
+
+
+/* ACCESORIOS */
+/* HERO */
+.hero-accesorios {
+    position: relative;
+    height: 92vh;
+    min-height: 25rem;
+    background-image: url('../assets/imagenes/accesorios-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-accesorios h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: .0938rem;
+    font-size: 3.125rem;
+    color: #ffffff;
+}
+
+/* CATEGORIAS */
+input[type="radio"] {
+    display: none;
+}
+
+.container {
+    max-width: 71.25rem;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.categorias-accesorios {
+    border-bottom: .0625rem solid #eee;
+    padding: 1.125rem 1.25rem;
+}
+
+.categorias-accesorios label {
+    cursor: pointer;
+    padding-bottom: .3125rem;
+    border-bottom: .125rem solid transparent;
+    transition: border-color 0.2s;
+}
+.categorias-accesorios ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.8125rem;
+}
+
+.categorias-accesorios a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 0.85rem;
+    letter-spacing: .0938rem;
+    transition: opacity 0.2s;
+}
+
+.categorias-accesorios a:hover {
+    opacity: 0.6;
+}
+
+/* BANNER JOYERO */
+.banner-accesorios img {
+    width: 100%;
+    height: auto;
+    max-height: 34.375rem;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* PRODUCTOS */
+.seccion-accesorios {
+    margin-bottom: 5rem;
+    margin-top: 2.5rem;
+}
+
+.titulo-categoria-accesorios {
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: .0938rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.5625rem;
+}
+
+.accesorios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem 1.875rem;
+}
+
+.accesorios-carta {
+    display: flex;
+    flex-direction: column;
+}
+
+.accesorios-imagen {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    margin-bottom: .75rem;
+}
+
+.accesorios-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.accesorios-carta:hover .accesorios-imagen img {
+    transform: scale(1.05);
+}
+/* DETALLES PRODUCTO */
+.accesorios-detalles h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: .125rem;
+}
+
+.accesorios-info p {
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+.accesorios-precio {
+    color: #111;
+    margin: .25rem 0 .75rem;
+}
+
+body:has(#todos:checked) label[for="todos"]
+body:has(#anillos:checked) label[for="anillos"],
+body:has(#collares:checked) label[for="collares"],
+body:has(#pulseras:checked) label[for="pulseras"],
+body:has(#bolsos:checked) label[for="bolsos"] {
+    color: #111;
+    font-weight: 600;
+    border-bottom-color: #111;
+}
+
+body:has(#anillos:checked) .accesorios-carta,
+body:has(#collares:checked) .accesorios-carta,
+body:has(#pulseras:checked) .accesorios-carta,
+body:has(#bolsos:checked) .accesorios-carta {
+    display: none;
+}
+
+body:has(#anillos:checked) .accesorios-carta[data-category="anillos"],
+body:has(#collares:checked) .accesorios-carta[data-category="collares"],
+body:has(#pulseras:checked) .accesorios-carta[data-category="pulseras"],
+body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
+    display: flex;
+}
+
+
+/* BOTÓN */
+.accesorios-boton {
+    width: 100%;
+    padding: .5rem .75rem;
+    background-color: #b5b5b539;
+    border: .0625rem solid #ccc;
+    border-radius: .5rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    color: #222;
+    cursor: pointer;
+    transition: all 0.2 ease;
+    margin-bottom: 3.125rem;
+}
+
+.accesorios-boton:hover {
+    background-color: #111;
+    color: #fff;
+    border-color: #111;
+}
+
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #141414;
+    color: #f4f4f4;
+    padding: .625rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer-tienda {
+    max-width: 100vw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3.125rem;
+    flex-direction: row;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.logo-marca {
+    display: inline-block;
+    margin-bottom: .875rem;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo-marca img {
+    width: 30%;
+}
+
+.footer-descripcion {
+    margin: 0 0 1.5625rem;
+    max-width: 28vw;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    color: #cccccc;
+}
+
+.footer-contacto {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #bbbbbb;
+    max-width: 15vw;
+}
+
+.footer-titulo {
+    margin: 0 0 .875rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .0938rem;
+    color: #ffffff;
+}
+
+.footer-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+.footer-lista li {
+    margin-bottom: .5rem;
+}
+
+.footer-lista a {
+    color: #d0d0d0;
+    text-decoration: none;
+    font-size: 1.05rem;
+}
+
+.footer-lista a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* MAPA */
+.footer-mapa {
+    flex: 1.3 1 0;
+}
+
+.div-mapa {
+    width: 100%;
+    height: 10.625rem;
+    border-radius: .375rem;
+    overflow: hidden;
+}
+
+.div-mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.footer-final {
+    max-width: 100vw;
+    margin: 1.875rem auto 0;
+    padding-top: .625rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    flex-direction: row;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #aaaaaa;
+}

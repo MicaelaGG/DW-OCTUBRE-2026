@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Micaela García García</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="inicio.html" class="logo">
+            <img src="assets/imagenes/icon.png" alt="logo">
+        </a>
+
+        <input type="checkbox" id="menu-hamburguesa" class="menu-hamburguesa">
+
+        <label for="menu-hamburguesa" class="hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <label for="menu-hamburguesa" class="superposicion"></label>
+
+        <nav class="menu-lateral">
+            <ul class="lista">
+                <li><a href="ropa-mujer.html">ROPA DE MUJER</a></li>
+                <li><a href="ropa-hombre.html">ROPA DE HOMBRE</a></li>
+                <li><a href="accesorios.html">ACCESORIOS</a></li>
+                <li><a href="nuestra-marca.html">NUESTRA MARCA</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-accesorios">
+            <h1>ACCESORIOS</h1>
+        </section>
+
+        <input type="radio" name="categoria" id="todos" checked>
+        <input type="radio" name="categoria" id="anillos" checked>
+        <input type="radio" name="categoria" id="collares" checked>
+        <input type="radio" name="categoria" id="pulseras" checked>
+        <input type="radio" name="categoria" id="bolsos" checked>
+
+        <nav class="categorias-accesorios">
+            <ul>
+                <li><label for="todos">TODOS</label></li>
+                <li><label for="anillos">ANILLOS</label></li>
+                <li><label for="collares">COLLARES</label></li>
+                <li><label for="pulseras">PULSERAS</label></li>
+                <li><label for="bolsos">BOLSOS</label></li>
+            </ul>
+        </nav>
+
+        <!--BANNER
+        <div class="banner-accesorios">
+            <img src="assets/imagenes/banner-joyero.jpg" alt="banner-accesorios">
+        </div>
+        -->
+
+        <section class="coleccion-accesorios container">
+
+            <div class="accesorios-grid">
+                <!--PRODUCTO 1-->
+                <div class="accesorios-carta" data-category="anillos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/anillo-1.jpg" alt="anillo-1">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Anillo de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 2-->
+                <div class="accesorios-carta" data-category="anillos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/accesorios-2.jpg" alt="anillo-2">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Anillo de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 3-->
+                <div class="accesorios-carta" data-category="anillos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/anillo-3.jpg" alt="anillo-3">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Anillo de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 4-->
+                <div class="accesorios-carta" data-category="anillos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/anillo-4.jpg" alt="anillo-4">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Anillo de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 5-->
+                <div class="accesorios-carta" data-category="collares" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/collar-2.jpg" alt="collar-2">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Collar de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 6-->
+                <div class="accesorios-carta" data-category="collares" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/collar-1.jpg" alt="collar-1">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Collar de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 7-->
+                <div class="accesorios-carta" data-category="collares" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/collar-3.jpg" alt="collar-3">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Collar de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 8-->
+                <div class="accesorios-carta" data-category="pulseras" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/pulsera-1.jpg" alt="pulsera-1">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Pulsera de plata</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 9-->
+                <div class="accesorios-carta" data-category="bolsos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/bolsos-1.jpg" alt="bolsos-1">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Bolso de cuero</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 10-->
+                <div class="accesorios-carta" data-category="bolsos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/bolsos-2.jpg" alt="bolsos-2">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Bolso plateado</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 11-->
+                <div class="accesorios-carta" data-category="bolsos" data-category="todos">
+                    <div class="accesorios-imagen">
+                        <img src="assets/imagenes/bolsos-3.jpg" alt="bolsos-3">
+                    </div>
+                    <div class="accesorios-detalles">
+                        <h3>Bolso de cuero</h3>
+                        <p class="accesorios-descripción">Descripción</p>
+                        <p class="accesorios-talla">Talla</p>
+                        <p class="accesorios-precio">Precio</p>
+                        <button class="accesorios-boton">Añadir al carrito</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+    <footer class="footer">
+
+        <div class="footer-tienda">
+
+            <div class="footer-intro">
+                <a href="inicio.html" class="logo-marca">
+                    <img src="assets/imagenes/icon.png">
+                </a>
+                <p class="footer-descripcion">
+                    Prendas atemporales, básicos elevados y piezas de temporada diseñadas para el día a día.
+                </p>
+                <p class="footer-contacto">
+                    spike@londonstudio.com +34 620 922 570 Instagram
+                </p>
+            </div>
+
+            <div class="footer-columnas">
+                <h2 class="footer-titulo">TIENDA</h2>
+                <ul class="footer-lista">
+                    <li><a href="ropa-mujer.html">MODA FEMENINA</a></li>
+                    <li><a href="ropa-hombre.html">MODA MASCULINA</a></li>
+                    <li><a href="accesorios.html">ACCESORIOS</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columnas">
+                <h2 class="footer-titulo">AYUDA</h2>
+                <ul class="footer-lista">
+                    <li><a href="nuestra-marca.html">Envíos y Devoluciones</a></li>
+                    <li><a href="nuestra-marca.html">Guía de tallas</a></li>
+                    <li><a href="nuestra-marca.html">Preguntas frecuentes</a></li>
+                    <li><a href="nuestra-marca.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columnas">
+                <h2 class="footer-titulo">LA MARCA</h2>
+                <ul class="footer-lista">
+                    <li><a href="nuestra-marca.html">Sobre Nosotros</a></li>
+                    <li><a href="nuestra-marca.html">Política de provacidad</a></li>
+                    <li><a href="nuestra-marca.html">Terminos y condiciones</a></li>
+                </ul>
+            </div>
+
+            <!--MAPA-->
+            <div class="footer-columnas mapa">
+                <h2 class="footer-titulo">DÓNDE ESTAMOS</h2>
+                <div class="div-mapa">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m24!1m12!1m3!1d3169.915900421864!2d-5.997016656981344!3d37.39182109999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m9!3e3!4m3!3m2!1d37.3917316!2d-5.9955146!4m3!3m2!1d37.3917231!2d-5.995493199999999!5e0!3m2!1ses!2ses!4v1795371375640!5m2!1ses!2ses"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>@2026 SPIKE LND. Todos los derechos reservados.</p>
+            <p>Envíos en 24/48h - Devoluciones fáciles</p>
+        </div>
+    </footer>
+</body>
