@@ -380,6 +380,417 @@ header img {
 
 
 
+/* PÁGINA - ROPA FEMENINA */
+/* HERO */
+.hero-mujer {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-femenina.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-mujer h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+/* NUEVA COLECCIÓN */
+.main-femenina {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 32px 48px;
+}
+
+.titulo-coleccion-femenina {
+    margin: 0 0 18px;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #333333;
+}
+
+.coleccion-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.coleccion-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.coleccion-carta {
+    display: block;
+    aspect-ratio: 1 / 1;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    overflow: hidden;
+}
+
+.coleccion-carta img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coleccion-flecha {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #333333;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+/* SECCIÓN BANNER ROPA -- NECESITA JS */
+.camisetas-banner {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    overflow: hidden;
+}
+
+.camisetas-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+
+/* SECCIÓN DE PRODUCTO ELEGIDO */
+.pantalon-destacado {
+    display: grid;
+    grid-template-columns: 0.7fr 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.pantalon-destacado img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.pantalon-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-top: 8px;
+}
+
+.pantalon-nombre {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #333333;
+}
+
+.pantalon-descripcion {
+    margin: 0 0 24px;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.pantalon-etiqueta {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.tallas-lista {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px
+}
+
+.talla-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.talla-btn:hover,
+.tall-btn:focus-visible {
+    border-color: #111111;
+    background-color: #eceae4;
+}
+
+.pantalon-precio {
+    margin: 0 0 20px;
+    font-size: 1rem;
+    color: #333333;
+}
+
+.btn-carrito {
+    width: 100%;
+    padding: 12x 16px;
+    border: 1px solid #777777;
+    background-color: #f8f7f4;
+    color: #333333;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-carrito:hover {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}
+
+
+
+
+/* ROPA HOMBRE */
+.hero-hombre {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imagenes/moda-masculina-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-hombre h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+
+
+
+/* ACCESORIOS */
+/* HERO */
+.hero-accesorios {
+    position: relative;
+    height: 80vh;
+    min-height: 400px;
+    background-image: url('../assets/imagenes/accesorios-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-accesorios h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+/* CATEGORIAS */
+input[type="radio"] {
+    display: none;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.categorias-accesorios {
+    border-bottom: 1px solid #eee;
+    padding: 18px 20px;
+}
+
+.categorias-accesorios label {
+    cursor: pointer;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+.categorias-accesorios ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+}
+
+.categorias-accesorios a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    transition: opacity 0.2s;
+}
+
+.categorias-accesorios a:hover {
+    opacity: 0.6;
+}
+
+/* BANNER JOYERO */
+.banner-accesorios img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* PRODUCTOS */
+.seccion-accesorios {
+    margin-bottom: 80px;
+    margin-top: 40px;
+}
+
+.titulo-categoria-accesorios {
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.accesorios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
+}
+
+.accesorios-carta {
+    display: flex;
+    flex-direction: column;
+}
+
+.accesorios-imagen {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.accesorios-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.accesorios-carta:hover .accesorios-imagen img {
+    transform: scale(1.05);
+}
+/* DETALLES PRODUCTO */
+.accesorios-detalles h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.accesorios-info p {
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+.accesorios-precio {
+    color: #111;
+    margin: 4px 0 12px;
+}
+
+body:has(#todos:checked) label[for="todos"]
+body:has(#anillos:checked) label[for="anillos"],
+body:has(#collares:checked) label[for="collares"],
+body:has(#pulseras:checked) label[for="pulseras"],
+body:has(#bolsos:checked) label[for="bolsos"] {
+    color: #111;
+    font-weight: 600;
+    border-bottom-color: #111;
+}
+
+body:has(#anillos:checked) .accesorios-carta,
+body:has(#collares:checked) .accesorios-carta,
+body:has(#pulseras:checked) .accesorios-carta,
+body:has(#bolsos:checked) .accesorios-carta {
+    display: none;
+}
+
+body:has(#anillos:checked) .accesorios-carta[data-category="anillos"],
+body:has(#collares:checked) .accesorios-carta[data-category="collares"],
+body:has(#pulseras:checked) .accesorios-carta[data-category="pulseras"],
+body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
+    display: flex;
+}
+
+
+/* BOTÓN */
+.accesorios-boton {
+    width: 100%;
+    padding: 8px 12px;
+    background-color: #b5b5b539;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    color: #222;
+    cursor: pointer;
+    transition: all 0.2 ease;
+    margin-bottom: 50px;
+}
+
+.accesorios-boton:hover {
+    background-color: #111;
+    color: #fff;
+    border-color: #111;
+}
+
 
 
 
@@ -493,202 +904,4 @@ header img {
     gap: 16px;
     font-size: 0.85rem;
     color: #aaaaaa;
-}
-
-
-
-
-/* PÁGINA - ROPA FEMENINA */
-
-/* HERO */
-.hero-mujer {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    background-image: url('../assets/imagenes/moda-femenina.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-blend-mode: color;
-    background-color: rgba(0, 0, 0, 0.2);
-}
-
-.hero-mujer h1 {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 100%;
-    text-align: center;
-    z-index: 1;
-    text-decoration: none;
-    letter-spacing: 1.5px;
-    font-size: 50px;
-    color: #ffffff;
-}
-
-
-/* NUEVA COLECCIÓN */
-.main-femenina {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 24px 32px 48px;
-}
-
-.titulo-coleccion-femenina {
-    margin: 0 0 18px;
-    font-size: 1rem;
-    font-weight: 400;
-    letter-spacing: 1px;
-    color: #333333;
-}
-
-.coleccion-wrapper {
-    position: relative;
-    display: flex;
-    align-items: center;
-}
-
-.coleccion-grid {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.coleccion-carta {
-    display: block;
-    aspect-ratio: 1 / 1;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    overflow: hidden;
-}
-
-.coleccion-carta img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.coleccion-flecha {
-    position: absolute;
-    right: -30px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: transparent;
-    border: none;
-    font-size: 1.8rem;
-    line-height: 1;
-    color: #333333;
-    cursor: pointer;
-    padding: 4px 8px;
-}
-
-
-/* SECCIÓN BANNER ROPA -- NECESITA JS */
-.camisetas-banner {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 6;
-    overflow: hidden;
-}
-
-.camisetas-banner img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-}
-
-
-
-/* SECCIÓN DE PRODUCTO ELEGIDO */
-.pantalon-destacado {
-    display: grid;
-    grid-template-columns: 0.7fr 1fr;
-    gap: 36px;
-    align-items: start;
-}
-
-.pantalon-destacado img {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    display: block;
-    object-fit: cover;
-    object-position: center top;
-}
-
-.pantalon-info {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding-top: 8px;
-}
-
-.pantalon-nombre {
-    margin: 0 0 12px;
-    font-size: 1.05rem;
-    font-weight: 400;
-    color: #333333;
-}
-
-.pantalon-descripcion {
-    margin: 0 0 24px;
-    font-size: 0.95rem;
-    color: #444444;
-}
-
-.pantalon-etiqueta {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 0.95rem;
-    color: #444444;
-}
-
-.tallas-lista {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 24px
-}
-
-.talla-btn {
-    width: 38px;
-    height: 38px;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    color: #333333;
-    font-size: 0.8rem;
-    cursor: pointer;
-}
-
-.talla-btn:hover, .tall-btn:focus-visible {
-    border-color: #111111;
-    background-color: #eceae4;
-}
-
-.pantalon-precio {
-    margin: 0 0 20px;
-    font-size: 1rem;
-    color: #333333;
-}
-
-.btn-carrito {
-    width: 100%;
-    padding: 12x 16px;
-    border: 1px solid #777777;
-    background-color: #f8f7f4;
-    color: #333333;
-    font-size: 0.95rem;
-    cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.btn-carrito:hover {
-    background-color: #222222;
-    color: #ffffff;
-    border-color: #222222;
 }
