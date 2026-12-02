@@ -43,3 +43,14 @@
     margin: 50px auto;
     background-color:rgb(59, 99, 148);
 }
+
+.lista {
+    list-style: none; /* Elimina los puntos de la lsta */
+    padding: 0; /* Le quita el espacio interno por defecto */
+    color: #1e40af;
+}
+
+.lista li {
+    margin-bottom: 12px; /* Espacio entre cada elemento */
+    font-family: Arial, Helvetica, sans-serif;
+}
