@@ -54,3 +54,43 @@
     margin-bottom: 12px; /* Espacio entre cada elemento */
     font-family: Arial, Helvetica, sans-serif;
 }
+
+/* LLAMO A LAS CLASES (con .) */
+.parrafo-uno {
+    color: #065f46;
+    background-color: #d1fae5;
+    padding: 10px;
+    border-left: 4px solid #10b981;
+}
+
+/* LLAMO A LOS ID (con #)*/
+#parrafo-dos {
+    color: #991b1b;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.div-ejercicio-4 {
+    width: 300px;
+    padding: 60px; /* Cambia el tamaño del rectángulo (más o menos alto porque altera el hueco interno) */
+    border: 3px solid;
+    margin: 30px auto;
+    background-color: #fef3c7;
+}
+
+.caja-2 {
+    width: 300px;
+    padding: 60px;
+    margin: 30px auto;
+    border: 10px solid #facc15;
+    border-radius: 20px; /* Bordes redondeados */
+}
+
+.caja-3 {
+    width: 300px;
+    padding: 60px;
+    margin: 30px auto;
+    border: 5px solid #fa3b15;
+    border-radius: 50%; /* Bordes redondeados */
+}
