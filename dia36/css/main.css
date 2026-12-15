@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.nav-button {
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: .625rem;
+    padding: 0.5rem 2rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: darkred;
+}
+
+.nav-button.active {
+    background-color: rgb(91, 2, 2);
+}
+
+main section {
+    display: none;
+}
+
+main section.active {
+    display: flex;
+}
+
+main {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: linen;
+}
+
+/* Contenedor para alinear las 3 tarjetas */
+.cards-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Dimensiones y perspectiva 3D */
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  perspective: 1000px; /* Crea la profundidad 3D */
+}
+
+/* Contenedor que realiza la rotación */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s ease-in-out;
+  transform-style: preserve-3d; /* Mantiene el espacio 3D para los hijos */
+}
+
+/* Rotación al pasar el ratón */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Estilos compartidos para ambas caras */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Soporte para Safari */
+  backface-visibility: hidden; /* Oculta la cara trasera cuando está de espaldas */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Diseño de la cara frontal */
+.flip-card-front {
+  background-color: #f9f4f4;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Diseño de la cara trasera (rotada inicialmente) */
+.flip-card-back {
+  background-color: #222;
+  transform: rotateY(180deg);
+}
+
+/* Ajuste de la imagen trasera */
+.flip-card-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Evita que la imagen se deforme */
+}
