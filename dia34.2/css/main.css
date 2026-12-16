@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Barra de navegación a todo el ancho y centrada */
+nav {
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-btn {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu-btn:hover {
+    background-color: #434343;
+}
+
+/* Clase opcional para marcar visualmente el botón activo */
+.menu-btn.activo {
+    background-color: #007bff;
+}
+
+main {
+    text-align: center;
+    margin-top: 60px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #222;
+}
+
+
+#lightbox{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+
+#lightbox.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox #background{
+    position: fixed;
+    background-color: #000000dd;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+#lightbox img{
+    width: 70vw;
+}
+
+img{
+    width: 30%;
+    margin: 0 35%;
+}
