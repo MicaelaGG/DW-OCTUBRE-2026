@@ -1,0 +1,56 @@
+.container {
+    margin: 30em auto;
+    height: 10em;
+    width: 10em;
+    position: relative;
+}
+
+.square {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    border-radius: 100%;
+    background-image: url(./venas.avif);
+    background-size: auto 100%;
+    background-position: 78px 78px;
+    box-shadow: inset -10px -5px 0px 0px rgba(178, 198, 195, .3);
+}
+
+.eyeball {
+    width: 50%;
+    height: 50%;
+    background: #000000;
+    position: absolute;
+    left: 25%;
+    top: 25%;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.iris {
+    width: 50%;
+    height: 50%;
+    background: #635f06;
+    position: absolute;
+    left: 25%;
+    top: 25%;
+    border-radius: 100%;
+    overflow: hidden;
+    box-shadow: inset -10px -5px 0px 0px rgba(1, 47, 67, 0.2);
+}
+
+h1 {
+    color: #fafafa;
+}
+
+.square::before {
+    content: "";
+    width: 10px;
+    height: 150px;
+    position: relative;
+    background-color: #ff7300;
+    display: block;
+    z-index: 1;
+    top: 10rem;
+    left: calc(5rem - 5px);
+}
