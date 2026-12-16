@@ -71,6 +71,8 @@
     text-decoration: underline;
 }
 
+
+/* EJERCICIO 4 */
 .div-ejercicio-4 {
     width: 300px;
     padding: 60px; /* Cambia el tamaño del rectángulo (más o menos alto porque altera el hueco interno) */
@@ -93,4 +95,18 @@
     margin: 30px auto;
     border: 5px solid #fa3b15;
     border-radius: 50%; /* Bordes redondeados */
+}
+
+/* EJERCICIO 5 */
+.primero {
+    width: 100px;
+    height: 100px;
+    background-color: #991b1b;
+}
+
+.segundo {
+    width: 100px;
+    height: 100px;
+    background-color: #991b1b;
+    border: 2;
 }
