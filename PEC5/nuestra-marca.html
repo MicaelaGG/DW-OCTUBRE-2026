@@ -38,76 +38,37 @@
     </header>
 
 
-    <main class="maquetacion">
+    <main class="parallax" id="parallax">
 
-        <!-- MENÚ FIJO - IZQUIERDA -->
-        <aside class="menu-izquierdo">
-            <nav>
-                <ul>
-                    <li><a href="#quienes-somos" class="link-menu active">QUIENES SOMOS</a></li>
-                    <li><a href="#nuestra-historia" class="link-menu">NUESTRA HISTORIA</a></li>
-                    <li><a href="#estilo" class="link-menu">ESTILO</a></li>
-                    <li><a href="#nuestras-tiendas" class="link-menu">NUESTRAS TIENDAS</a></li>
-                </ul>
-        </aside>
+        <div class="div-sticky">
 
-        <!-- BLOQUES INFO - EFECTO SCROLL -->
-        <div class="info-bloques" id="scroll-bloques">
+            <!-- MENÚ FIJO - COLUMNA IZQUIERDA -->
+            <aside class="menu-izquierdo">
+                <nav>
+                    <ul>
+                        <li><button type="button" class="link-menu active" data-step="0">QUIENES SOMOS</button></li>
+                        <li><button type="button" class="link-menu" data-step="1">NUESTRA HISTORIA</button></li>
+                        <li><button type="button" class="link-menu" data-step="2">ESTILO</button></li>
+                        <li><button type="button" class="link-menu" data-step="3">NUESTRAS TIENDAS</button></li>
+                    </ul>
+                </nav>
+            </aside>
 
-            <!-- QUIENES SOMOS -->
-            <div id="quienes-somos" class="bloque">
-                <div class="interior-bloque">
-                    <img src="assets/imagenes/quienes-somos.jpg" alt="quienes somos">
-                    <div class="texto-bloque">
-                        <h2>QUIENES SOMOS</h2>
-                        <p>Somos una marca de ropa que busca ofrecer prendas de calidad y estilo a nuestros clientes.
-                            Nos enfocamos en la moda sostenible y en la creación de piezas atemporales que puedan ser
-                            usadas en cualquier ocasión.</p>
+            <!-- FOLDER - COLUMNA DERECHA -->
+            <div class="folder" id="folder">
+
+                <div class="folder-wrapper" id="folder-wrapper">
+
+                    <!-- PARTE TRASERA DEL FOLDER (FONDO INFO) -->
+                    <div class="back-folder">
+                        <div class="back-folder-tab">SOBRE NOSOTROS</div>
                     </div>
-                </div>
-            </div>
 
-            <!-- NUESTRA HISTORIA -->
-            <div id="nuestra-historia" class="bloque">
-                <div class="interior-bloque">
-                    <img src="assets/imagenes/nuestra-historia.jpg" alt="nuestra historia">
-                    <div class="texto-bloque">
-                        <h2>NUESTRA HISTORIA</h2>
-                        <p>Somos una marca de ropa que busca ofrecer prendas de calidad y estilo a nuestros clientes.
-                            Nos enfocamos en la moda sostenible y en la creación de piezas atemporales que puedan ser
-                            usadas en cualquier ocasión.</p>
-                    </div>
                 </div>
-            </div>
 
-            <!-- ESTILO -->
-            <div id="estilo" class="bloque">
-                <div class="interior-bloque">
-                    <img src="assets/imagenes/estilo.jpg" alt="estilo">
-                    <div class="texto-bloque">
-                        <h2>ESTILO</h2>
-                        <p>Somos una marca de ropa que busca ofrecer prendas de calidad y estilo a nuestros clientes.
-                            Nos enfocamos en la moda sostenible y en la creación de piezas atemporales que puedan ser
-                            usadas en cualquier ocasión.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- NUESTRAS TIENDAS -->
-            <div id="nuestras-tiendas" class="bloque">
-                <div class="interior-bloque">
-                    <img src="assets/imagenes/nuestras-tiendas.jpg" alt="nuestras tiendas">
-                    <div class="texto-bloque">
-                        <h2>NUESTRAS TIENDAS</h2>
-                        <p>Somos una marca de ropa que busca ofrecer prendas de calidad y estilo a nuestros clientes.
-                            Nos enfocamos en la moda sostenible y en la creación de piezas atemporales que puedan ser
-                            usadas en cualquier ocasión.</p>
-                    </div>
-                </div>
             </div>
 
         </div>
-
     </main>
 
 
