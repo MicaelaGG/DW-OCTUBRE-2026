@@ -55,16 +55,59 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        //Parallax en img de primera hoja//
+        // Parallax en img de primera hoja /
         if (innerImagenes[0]) {
             const firstImgOffset = clamp(progress / 0.35) * -25;
             innerImagenes[0].style.transform = 'translate3d(0, ${firstImgOffset}px, 0)';
         }
 
-        //
+        // SEÑALIZACIÓN DE MENÚ IZQUIERDO SEGÚN HOJA ACTIVA //
+        let activeStep = 0;
+        if (progress >= 0.74) {
+            activeStep = 3;
+        } else if (progress >= 0.48) {
+            activeStep = 2;
+        } else if (progress >= 0.22) {
+            activeStep = 1;
+        } else {
+            activeStep = 0;
+        }
 
-
-
+        menuLinks.forEach((link, idx) => {
+            link.classList.toggle('active', idx === activeStep);
+        });
     }
+
+    // para añadir fluidez //
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(() => {
+                updateParallaxFolder();
+                ticking = false;
+            });
+            ticking = true
+        }
+    }, { pasive: true });
+
+    // para cargar al estado inicial //
+    updateParallaxFolder();
+
+    // Añadir la navegación directa desde el menú izquierdo //
+    const targetProgressPoints = [0.21, 0.47, 0.73, 0.97];
+
+    menuLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+            const step = parseInt(link.dataset.step, 10);
+            const scrollabelDistance = seguimiento.offsetHeight - window.innerHeight;
+            const trackTop = seguimiento.offsetTop;
+            const targetScrollY = trackTop + (scrollabelDistance + targetProgressPoints[step]);
+
+            window.scrollTo({
+                top: targetScrollY,
+                behavior: 'smooth'
+            });
+        })
+    })
 
 })
