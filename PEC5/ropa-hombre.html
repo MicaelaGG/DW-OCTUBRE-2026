@@ -29,6 +29,7 @@
 
         <nav class="menu-lateral">
             <ul class="lista">
+                <li><a href="inicio.html">INICIO</a></li>
                 <li><a href="ropa-mujer.html">ROPA DE MUJER</a></li>
                 <li><a href="ropa-hombre.html">ROPA DE HOMBRE</a></li>
                 <li><a href="accesorios.html">ACCESORIOS</a></li>
@@ -39,30 +40,39 @@
 
 
     <main>
-        <section class="hero-hombre">
+        <section class="hero-mujer">
+            <img src="assets/imagenes/hero-hombre-fondo.jpg" alt="hero-mujer-fondo" class="parallax-layer capa-fondo"
+                data-speed="18">
+            <img src="assets/imagenes/hero-hombre-frente.png" alt="hero-mujer-frente" class="parallax-layer capa-frente"
+                data-speed="40">
             <h1>MODA MASCULINA</h1>
         </section>
 
+
         <section class="main-femenina">
 
+            <!-- CARROUSEL -->
             <section class="coleccion-femenina">
                 <h2 id="novedades-femenina" class="titulo-coleccion-femenina">NUEVA COLECCIÓN</h2>
 
-                <section class="coleccion-wrapper">
-                    <div class="coleccion-grid">
-                        <a href="#primera-novedad" class="coleccion-carta">
-                            <img src="assets/imagenes/camiseta-moda-femeninajpg.jpg" alt="camiseta-colección">
-                        </a>
-                        <a href="#primera-novedad" class="coleccion-carta">
-                            <img src="assets/imagenes/camiseta-2.jpg" alt="camiseta-colección">
-                        </a>
-                        <a href="#primera-novedad" class="coleccion-carta">
-                            <img src="assets/imagenes/camiseta-3.jpg" alt="camiseta-colección">
-                        </a>
+                <div class="container">
+                    <button type="button" class="btn-carrousel" aria-label="Anterior"></button>
+                    <div class="carrousel-container">
+                        <div class="carrousel-fotos">
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                            <div class="carrousel"><img src="assets/imagenes/accesorios-1.jpg" alt="colección"></div>
+                        </div>
                     </div>
+                    <button type="button" class="btn-carrousel" aria-label="Siguiente"></button>
 
-                    <button type="button" class="coleccion-flecha"> > </button>
-                </section>
+                    <!-- meter aquí (debajo del bloque del carrousel) los 5 puntitos -->
+                </div>
             </section>
 
 

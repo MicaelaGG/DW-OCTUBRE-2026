@@ -11,25 +11,6 @@
     box-sizing: border-box;
 }
 
-:root {
-
-    /* COLORES GLOBALES (Color Hunt)*/
-    --color-principal: #000000;
-    --color-secundario: #CFFFE2;
-    --color-accento: #A2D5C6;
-    --color-fondo: #F6F6F6;
-    --color-texto: #333333;
-    --color-enlace: #1effc3;
-    --color-tercierio: #838383;
-
-    /* TIPOGRAFÍAS Y TAMAÑOS DE FUENTE */
-    --fuente-principal: 'Arial', sans-serif;
-    --tamaño-texto-base: 1rem;
-    --tamaño-título: 1.5rem;
-    --tamaño-subtítulo: 1.25rem;
-
-}
-
 body {
     overflow-x: hidden;
     font-family: oswald;
@@ -37,7 +18,7 @@ body {
 
 header {
     position: absolute;
-    z-index: 1;
+    z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -385,12 +366,30 @@ header img {
     position: relative;
     width: 100%;
     height: 100vh;
-    background-image: url('../assets/imagenes/moda-femenina.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-blend-mode: color;
-    background-color: rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    background-color: #000;
+}
+
+.hero-mujer .parallax-layer {
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    pointer-events: none;
+    will-change: transform;
+    transition: transform 0.12s ease-out
+}
+
+.hero-mujer .capa-fondo {
+    z-index: 1;
+    filter: brightness(0.8);
+}
+
+.hero-mujer .capa-frente {
+    z-index: 2;
 }
 
 .hero-mujer h1 {
@@ -400,17 +399,18 @@ header img {
     transform: translate(-50%, -50%);
     width: 100%;
     text-align: center;
-    z-index: 1;
+    z-index: 3;
     text-decoration: none;
     letter-spacing: .0938rem;
     font-size: 3.125rem;
     color: #ffffff;
+    pointer-events: none;
 }
 
 
 
 /* CARROUSEL - NUEVA COLECCIÓN */
-.colección-femenina {        /*título*/
+.coleccion-femenina {        /*título*/
     padding: 3.75rem 0 5rem;
     background-color: #fff;
     color: #111;
@@ -425,9 +425,10 @@ header img {
 }
 
 .container {        /*contenedor principal*/
+    position: relative;
     width: 100%;
     margin: 0 auto;
-    padding: 0;
+    padding: 0 3.5rem;
     display: grid;
     place-items: center;
 }
@@ -441,7 +442,7 @@ header img {
     padding: 1.25rem 0;
 }
 
-.carrousel-container .btn-carrousel {   /*flechas laterales*/
+.container .btn-carrousel {   /*flechas laterales*/
     position: absolute;
     top: calc(50% - .875rem);
     height: 1.75rem;
@@ -451,7 +452,87 @@ header img {
     cursor: pointer;
     z-index: 10;
     transition: transform 0.2s ease, border-color 0.2s ease;
+    background: transparent;
 }
+
+.container .btn-carrousel:hover {
+    border-color: #666;
+}
+
+.container .btn-carrousel.inactive {
+    border-color: #ccc;
+    pointer-events: none;
+}
+
+.container .btn-carrousel:first-of-type {
+    transform: rotate(-45deg);
+    left: 1.25rem;
+}
+
+.container .btn-carrousel:first-of-type:hover {
+    transform: rotate(-45deg) scale(1.15);
+}
+
+.container .btn-carrousel:last-of-type {
+    transform: rotate(135deg);
+    right: 1.25rem;
+}
+
+.container .btn-carrousel:last-of-type:hover {
+    transform: rotate(135deg) scale(1.15);
+}
+
+.carrousel-container .carrousel-fotos {   /*bloque de imagenes*/
+    display: flex;
+    width: 1000%;
+    height: 100%;
+    transition: all 0.5s ease;
+}
+
+.carrousel-container .carrousel-fotos .carrousel {  /*cada tarjeta de carrpusel*/
+    height: 100%;
+    margin: auto 10px;
+    background-color: #f6f6f6;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+
+.carrousel-container .carrousel-fotos .carrousel img {  /*imagen dentro de cada tarjeta*/
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* recorta la foto si deformarla*/
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+
+@media only screen and (min-width: 68.75rem) {
+    .carrousel-container .carrousel-fotos .carrousel {
+        width: calc(2.5% - 1.25rem);
+    }       
+}
+
+@media only screen and (max-width: 68.75rem) {
+    .carrousel-container .carrousel-fotos .carrousel {
+        width: calc(3.33333333% - 1.25rem);
+    }   
+}
+
+@media only screen and (max-width: 56.25rem) {
+    .carrousel-container .carrousel-fotos .carrousel {
+        width: calc(5% - 1.25rem);
+    }   
+}
+
+@media only screen and (max-width: 34.375rem) {
+    .carrousel-container .carrousel-fotos .carrousel {
+        width: calc(10% - 1.25rem);
+    }   
+}
+
+
+
 
 
 /* SECCIÓN BANNER ROPA -- NECESITA JS */
@@ -591,7 +672,6 @@ header img {
     font-size: 3.125rem;
     color: #ffffff;
 }
-
 
 
 
@@ -787,9 +867,10 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
     position: relative;
     height: 500vh;
     width: 100%;
+    background-color: #050505;
 }
 
-.sticky {  /* hacemos 2 columnas y dejamos la base clavada en la pantalla*/
+.div-sticky {  /* hacemos 2 columnas y dejamos la base clavada en la pantalla*/
     position: sticky;
     top: 0;
     height: 100vh;
@@ -832,14 +913,14 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
     color: rgba(255, 255, 255, 0.8);
 }
 
-.link-menu .active {
+.link-menu.active {
     color: #fff;
     font-weight: 600;
     padding-left: 1.125rem;
 }
 
 /* para que se muestre activo mientras estás leyendo la categoría rspectiva */
-.link-menu .active::before {
+.link-menu.active::before {
     content: "";
     position: absolute;
     left: 0;
@@ -931,10 +1012,10 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
 }
 
 /* cada color de sección que irá apareciendo */
-.sheet-section [data-index="0"] {background-color: #f3f3f3; z-index: 1;}
-.sheet-section [data-index="1"] {background-color: #e6e6e6; z-index: 2; transform: translateY(115%);}
-.sheet-section [data-index="2"] {background-color: #dcdcdc; z-index: 3; transform: translateY(115%);}
-.sheet-section [data-index="1"] {background-color: #d1d1d1; z-index: 4; transform: translateY(115%);}
+.sheet-section[data-index="0"] { background-color: #f3f3f3; z-index: 1; }
+.sheet-section[data-index="1"] { background-color: #e6e6e6; z-index: 2; transform: translateY(115%); }
+.sheet-section[data-index="2"] { background-color: #dcdcdc; z-index: 3; transform: translateY(115%); }
+.sheet-section[data-index="3"] { background-color: #d1d1d1; z-index: 4; transform: translateY(115%); }
 
 /* secciones posicionadas de izquierda a derecha */
 .paper-tab {
@@ -1020,7 +1101,7 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
     position: absolute;
     inset: .875rem 0 0 0;
     border-radius: 1.25rem;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 022) 0%, rgba(120, 130, 155, 0.12) 45%, rgba(255, 255, 255, 0.28) 100%);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(120, 130, 155, 0.12) 45%, rgba(255, 255, 255, 0.28) 100%);
     backdrop-filter: blur(1.125rem);
     -webkit-backdrop-filter: blur(1.125rem);
     border: .0938rem solid rgba(255, 255, 255, 0.55);
@@ -1039,7 +1120,7 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
     position: absolute;
     inset: 0;
     border-radius: 1.25rem;
-    background: radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 045), transparent 45%), radial-gradient(circle at 85% 85%, rgba(130, 190, 255, 0.25), transparent 50%);
+    background: radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.45), transparent 45%), radial-gradient(circle at 85% 85%, rgba(130, 190, 255, 0.25), transparent 50%);
     pointer-events: none;
 }
 
@@ -1056,6 +1137,8 @@ body:has(#bolsos:checked) .accesorios-carta[data-category="bolsos"] {
     letter-spacing: .0938rem;
     color: rgba(255, 255, 255, 0.65);
 }
+
+
 
 
 /* FOOTER */
