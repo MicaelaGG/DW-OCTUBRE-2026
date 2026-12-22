@@ -20,13 +20,17 @@ img {
 }
 
 header {
-    background: #fff3e6;
-    padding: 10px 50px 10px 0;
+    position: fixed;
+    width: 100%;
+    padding: 6px 50px 6px 0;
     text-align: center;
     display: flex;
     justify-content: space-between;
     flex-direction: row;
     align-items: center;
+    margin:0;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 20px rgb(92, 51, 23, 0.22);
 }
 
 .enlace {
@@ -40,7 +44,7 @@ header>form {
 }
 
 header img {
-    width: 150px;
+    width: 140px;
     gap: 100px;
 }
 
@@ -53,16 +57,25 @@ ul {
 }
 
 ul a {
-    color: #7d3e2b;
+    color: #6f3929;
+    mix-blend-mode: difference;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
 ul a:hover {
-    color: #cb7257;
+    color: #b4764f;
 }
 
 ul a:active {
     color: #cb7257;
 }
+
+.hero {
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-image: url('/dia40/images/hero.jpeg');
+}
+
